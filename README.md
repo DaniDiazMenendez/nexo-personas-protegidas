@@ -26,11 +26,9 @@ Comprobación de sintaxis: `node --check app.js` y `node --check simulation.js`.
 
 ## GitHub Pages
 
-Archivos de publicación: `index.html`, `styles.css`, `app.js`, `simulation.js` y `.nojekyll`. No hay paso de compilación.
+Publicado en <https://danidiazmenendez.github.io/nexo-personas-protegidas/>.
 
-Configuración prevista del repositorio: Settings → Pages → Deploy from a branch → rama principal, carpeta `/ (root)`. La URL será `https://<cuenta>.github.io/<repositorio>/`.
-
-La creación del repositorio y la publicación requieren acceso autenticado a GitHub. Tener los archivos preparados no significa que el sitio esté publicado.
+GitHub Pages sirve `index.html`, `styles.css`, `app.js` y `simulation.js` desde la carpeta raíz de `main`. No hay paso de compilación.
 
 ## Límites de la propuesta
 
