@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082d38">
+  <meta name="description" content="Demo ficticia de automatización de procesos y protección de datos de Personas en Azure.">
+  <title>Nexo — Personas protegidas, procesos inteligentes</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./simulation.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Ir al contenido</a>
+  <header class="topbar">
+    <a class="brand" href="#vision" aria-label="Nexo, inicio"><span class="brand-symbol">n</span> nexo<span class="brand-dot">.</span><span class="brand-caption">PEOPLE INTELLIGENCE</span></a>
+    <div class="demo-label"><span class="dot"></span> DEMO INTERACTIVA <span class="separator">/</span> DATOS FICTICIOS</div>
+    <button class="text-button" id="tour-button">Iniciar recorrido <span aria-hidden="true">↗</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">MENOS TAREAS MANUALES. MÁS CONFIANZA.</div>
+        <h1>Personas protegidas.<br>Procesos <em>inteligentes.</em></h1>
+        <p>Transformá documentos en decisiones, sin convertir la información de Personas en datos abiertos para toda la organización.</p>
+        <div class="hero-actions"><button class="primary" id="hero-start">Explorar la solución <span aria-hidden="true">→</span></button><span class="hero-note">De la necesidad al diseño en Azure</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-tag tag-one"><span>▤</span> Documentos dispersos</div>
+        <div class="floating-tag tag-two"><span>✦</span> Lectura asistida por IA</div>
+        <div class="floating-tag tag-three"><span>◇</span> Acceso por propósito</div>
+        <div class="core"><svg viewBox="0 0 80 90"><path d="M40 8 68 20v25c0 18-14 29-28 36C26 74 12 63 12 45V20Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="m26 44 10 10 20-23" fill="none" stroke="currentColor" stroke-width="4"/></svg></div>
+        <div class="art-caption">EL DATO CORRECTO.<br><strong>SOLO PARA QUIEN CORRESPONDE.</strong></div>
+      </div>
+    </section>
+    <nav class="tabs" aria-label="Secciones de la demo">
+      <a href="#vision" data-tab="vision"><span>01</span> La oportunidad</a>
+      <a href="#proceso" data-tab="proceso"><span>02</span> Recorrido en vivo</a>
+      <a href="#arquitectura" data-tab="arquitectura"><span>03</span> Arquitectura Azure</a>
+      <a href="#privacidad" data-tab="privacidad"><span>04</span> Privacidad y control</a>
+    </nav>
+    <div class="workspace">
+      <section id="content" tabindex="-1"></section>
+      <aside class="journey">
+        <div class="section-label">SIMULADOR DEL RECORRIDO <span class="live-indicator">●</span></div>
+        <h2>Un documento.<br>Un circuito de confianza.</h2>
+        <label for="module">Proceso de negocio</label>
+        <select id="module"><option value="payroll">Remuneraciones</option><option value="performance">Evaluaciones de desempeño</option></select>
+        <div id="steps" class="steps"></div>
+        <div class="playback"><button id="play" class="primary">▶ Reproducir</button><button id="next" class="secondary" aria-label="Avanzar una etapa">→</button><button id="reset" class="secondary" aria-label="Reiniciar recorrido">↺</button></div>
+        <div class="progress"><div id="progress-fill"></div></div>
+        <p id="play-status" class="small" role="status"></p>
+        <div class="journey-foot"><span>◇</span> Controles y servicios simulados.<br>No se envían datos a Azure.</div>
+      </aside>
+    </div>
+  </main>
+  <footer><span><strong>nexo.</strong> Una propuesta de diseño, no un sistema productivo.</span><span>100% ficticio · Sin conexión a servicios reales</span></footer>
+</body>
+</html>
